@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Equipment</title>
+</head>
+<body>
+
+<h1>Edit Equipment</h1>
+
+<form method="POST">
+
+    <input type="text" name="equipment_name" value="{{ equipment[1] }}" required>
+    <br><br>
+
+    <input type="text" name="equipment_id" value="{{ equipment[2] }}" required>
+    <br><br>
+
+    <input type="text" name="department" value="{{ equipment[3] }}" required>
+    <br><br>
+
+    <select name="status">
+        <option value="Working">Working</option>
+        <option value="Maintenance">Maintenance</option>
+        <option value="Faulty">Faulty</option>
+    </select>
+
+    <br><br>
+
+    <button type="submit">Update Equipment</button>
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Equipment</title>
+</head>
+<body>
+
+<h1>Add Equipment</h1>
+
+<form method="POST">
+
+    <input type="text" name="equipment_name" placeholder="Equipment Name" required>
+
+    <br><br>
+
+    <input type="text" name="equipment_id" placeholder="Equipment ID" required>
+
+    <br><br>
+
+    <input type="text" name="department" placeholder="Department" required>
+
+    <br><br>
+
+    <select name="status">
+        <option value="Working">Working</option>
+        <option value="Maintenance">Maintenance</option>
+        <option value="Faulty">Faulty</option>
+    </select>
+
+    <br><br>
+
+    <button type="submit">Save Equipment</button>
+
+</form>
+
+</body>
+</html>

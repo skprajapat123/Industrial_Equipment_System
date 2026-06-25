@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Equipment</title>
+</head>
+<body>
+
+<h1>Search Equipment</h1>
+
+<form method="POST">
+
+    <input type="text"
+           name="equipment_id"
+           placeholder="Enter Equipment ID">
+
+    <button type="submit">Search</button>
+
+</form>
+
+<br><br>
+
+{% if equipment %}
+
+<h2>Result</h2>
+
+<table border="1">
+
+<tr>
+    <th>ID</th>
+    <th>Equipment Name</th>
+    <th>Equipment ID</th>
+    <th>Department</th>
+    <th>Status</th>
+</tr>
+
+<tr>
+    <td>{{ equipment[0] }}</td>
+    <td>{{ equipment[1] }}</td>
+    <td>{{ equipment[2] }}</td>
+    <td>{{ equipment[3] }}</td>
+    <td>{{ equipment[4] }}</td>
+</tr>
+
+</table>
+
+{% endif %}
+
+</body>
+</html>

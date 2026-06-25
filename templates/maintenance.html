@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Maintenance Record</title>
+</head>
+<body>
+
+<h1>Add Maintenance Record</h1>
+
+<form method="POST">
+
+    <input type="text"
+           name="equipment_id"
+           placeholder="Equipment ID"
+           required>
+
+    <br><br>
+
+    <input type="date"
+           name="maintenance_date"
+           required>
+
+    <br><br>
+
+    <input type="text"
+           name="technician"
+           placeholder="Technician Name"
+           required>
+
+    <br><br>
+
+    <textarea
+        name="remarks"
+        placeholder="Remarks">
+    </textarea>
+
+    <br><br>
+
+    <button type="submit">
+        Save Record
+    </button>
+
+</form>
+
+</body>
+</html>
